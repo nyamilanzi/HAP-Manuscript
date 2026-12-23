@@ -20,15 +20,4 @@ The outcomes were reported clinician-diagnosed asthma or related bronchitis and 
 
 ## Reproducing the results
 
-The analysis used R 4.5.0 with `haven` 2.5.5 and `survey` 4.5. Authorised researchers can use the original MEIRU Stata extract, `NCD_data_edith27Aug21.dta`. Keep the extract in a restricted location outside this repository. Access is managed through the [MEIRU Microdata Portal](https://meiru.mw/microdataportal/index.php/catalog/24).
-
-From the repository root, set the paths below to the authorised extract and a local results directory. Each script creates its own new output folder.
-
-```sh
-HAP_INPUT="/path/to/restricted/NCD_data_edith27Aug21.dta"
-HAP_RESULTS="/path/to/local/results"
-Rscript analysis/hap24_main_analysis.R "$HAP_INPUT" "$HAP_RESULTS/main"
-Rscript analysis/hap24_supplementary_analysis.R "$HAP_INPUT" "$HAP_RESULTS/supplement"
-```
-
-Each run writes CSV summaries and an R session information file. The main script writes figure counts and odds ratios with confidence intervals.
+The analysis used R 4.5.0 with `haven` 2.5.5 and `survey` 4.5. Authorised researchers can request the data through the [MEIRU Microdata Portal](https://meiru.mw/microdataportal/index.php/catalog/24).
